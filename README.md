@@ -5,15 +5,15 @@ Gökdeniz Çetin, Marmara Üniversitesi. Araştırma Yöntem ve Teknikleri final
 4464 öğrencilik açık veri seti betimsel istatistik, Mann-Whitney U, Spearman korelasyonu ve ki-kare ile incelenmiştir. Depresyon göstergesi klinik tanı değildir.
 
 ## Dosyalar
-- `depresyon.ipynb`: analizler (Google Colab)
+- `depresyon(3).ipynb`: analizler (Google Colab)
 - `analiz.py`: veri yükleme, doğrulama, CGPA karşılaştırması
 - `main.py`: komut satırından çalıştırma
 - `tests/`: birim, entegrasyon, sistem, kara kutu ve beyaz kutu testleri
 - `outputs/`: grafikler, UML diyagramları, test çıktısı
 
 ## Kurulum ve çalıştırma
-    git clone https://github.com/gcetin74/merhaba.git
-    cd merhaba
+    git clone https://github.com/gcetin74/Depresyon_arastirma_yontem.git
+    cd Depresyon_arastirma_yontem
     pip install -r requirements.txt
     python main.py
     python -m pytest -v --cov=analiz --cov-branch
